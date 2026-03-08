@@ -2,6 +2,12 @@
 
 一个专注于龙虾养殖技能学习的全栈Web应用，实现关键词搜索→技能排行榜→详情查看完整闭环。
 
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-blue?logo=github)](https://github.com/zaozier/lobster-university)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fzaozier%2Flobster-university%2Ftree%2Fmain%2Ffrontend&env=VITE_API_BASE_URL&envDescription=后端API地址&envLink=https%3A%2F%2Frailway.app%2F)
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/new?template=https%3A%2F%2Fgithub.com%2Fzaozier%2Flobster-university%2Ftree%2Fmain%2Fbackend)
+
+**在线演示**: [前端](https://lobster-university.vercel.app) | [后端API](https://lobster-university.up.railway.app/api/health) （部署后更新）
+
 ## ✨ 核心功能
 
 - **智能搜索**: 输入关键词即可搜索相关龙虾养殖技能
